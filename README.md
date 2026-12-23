@@ -1,4 +1,4 @@
-\# C Programming Labs
+# C Programming Labs
 
 
 
@@ -6,17 +6,17 @@ A collection of C programs and lab exercises from my first-year Computer Program
 
 
 
-\## Topics Covered
+## Topics Covered
 
-\- Arrays, Strings \& Recursion
+- Arrays, Strings \& Recursion
 
-\- Pointers \& Dynamic Memory Allocation (`malloc`, `calloc`, `free`)
+- Pointers \& Dynamic Memory Allocation (`malloc`, `calloc`, `free`)
 
-\- Structs \& File I/O
+- Structs \& File I/O
 
 
 
-\## How to Run
+## How to Run
 
 Compile any file using GCC:
 
